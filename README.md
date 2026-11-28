@@ -8,7 +8,7 @@ Open to Web3 frontend and React / Next.js frontend opportunities.
 
 ## Featured Projects
 
-### [Sophran Tools](https://github.com/Sophran-fbj/sophran-tools)
+### [TxRay](https://github.com/Sophran-fbj/txray)
 
 A Web3 security toolkit for inspecting token approvals, calldata, and EIP-712 signatures.
 
@@ -17,7 +17,7 @@ A Web3 security toolkit for inspecting token approvals, calldata, and EIP-712 si
 - Built with Next.js, React, TypeScript, wagmi, viem, RainbowKit, and TanStack Query
 - Tested with Vitest and Playwright
 
-[Live Demo](https://sophran-tools.vercel.app) · [Repository](https://github.com/Sophran-fbj/sophran-tools)
+[Live Demo](https://sophran-tools.vercel.app/tools/txray) · [Repository](https://github.com/Sophran-fbj/txray)
 
 ### [Transaction Cinema](https://github.com/Sophran-fbj/transaction-cinema)
 
