@@ -46,6 +46,8 @@ A privacy-first browser extension that reveals onchain identity when hovering ov
 Contributed bug fixes and regression tests to established React and Web3 projects:
 
 - **[react-admin](https://github.com/marmelab/react-admin)** — Fixed a React 19 `TabbedForm` update loop ([#11379](https://github.com/marmelab/react-admin/pull/11379)) and corrected `storeKey={false}` handling in `PrevNextButtons` ([#11371](https://github.com/marmelab/react-admin/pull/11371)).
+- **React Hook Form** — Fixed a regression that included disabled fields in form submissions after `reset()` and added regression tests. [#14029](https://github.com/react-hook-form/react-hook-form/pull/14029)
+- **Adobe React Spectrum** — Restored React event type inference in the pnpm global virtual store by declaring optional React type peers across four published packages. [#10953](https://github.com/adobe/react-spectrum/pull/10953)
 - **[Blockscout Frontend](https://github.com/blockscout/frontend)** — Improved token-transfer navigation in advanced-filter address fields ([#3701](https://github.com/blockscout/frontend/pull/3701)).
 
 ## Other Work
